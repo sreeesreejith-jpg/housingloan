@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compact EMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-animate"></div>
+    <div class="container compact-mode">
+        <header class="mini-header">
+            <h1>Housing Loan EMI</h1>
+        </header>
+
+        <main class="single-card-layout">
+            <div class="card compact-card">
+                <!-- Result at the very top -->
+                <div class="top-result">
+                    <label>MONTHLY EMI</label>
+                    <div id="monthly-emi" class="emi-red-bold">0</div>
+                </div>
+
+                <div class="compact-grid">
+                    <!-- Plot Section -->
+                    <div class="input-section-compact">
+                        <h3>Plot Purchase</h3>
+                        <div class="dense-input-group">
+                            <label for="land-area">Cents</label>
+                            <input type="number" id="land-area" step="0.01">
+                        </div>
+                        <div class="dense-input-group">
+                            <label for="cost-per-cent">Cost/Cent</label>
+                            <input type="number" id="cost-per-cent" step="1">
+                        </div>
+                    </div>
+
+                    <!-- Construction Section -->
+                    <div class="input-section-compact">
+                        <h3>Construction & Other</h3>
+                        <div class="dense-input-group">
+                            <label for="built-up-area">Sq.Ft</label>
+                            <input type="number" id="built-up-area" step="1">
+                        </div>
+                        <div class="dense-input-group">
+                            <label for="cost-per-sqft">Cost/Sq.Ft</label>
+                            <input type="number" id="cost-per-sqft" step="1">
+                        </div>
+                        <div class="dense-input-group">
+                            <label for="other-expenses">Other Expenses</label>
+                            <input type="number" id="other-expenses" step="1">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fixed-info-bar">
+                    <div class="loan-total-bottom">Total Loan: <span id="total-principal-bottom">0</span></div>
+                    <div class="loan-details-bottom">30 Years @ 7.5% Interest</div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
